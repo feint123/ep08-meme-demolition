@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>谁炸塌的？！ · 宇宙级热梗巨构拆迁</title>
+  <script defer src="https://s1.hdslb.com/bfs/seed/toy/app/sdk/toy-sdk.js"></script>
+  <link rel="stylesheet" href="./styles.JPJXM4ZG.css" />
+  <link rel="preconnect" href="https://s1.hdslb.com" crossorigin />
+  <link rel="dns-prefetch" href="https://s1.hdslb.com" />
+  <link rel="modulepreload" href="./app.UFRIJQYY.js" />
+</head>
+<body>
+  <div id="toy-boot-splash" aria-hidden="true" style="position:fixed;inset:0;z-index:99999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#0b0f17;color:#f8fafc;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;transition:opacity .24s ease;will-change:opacity;"><style>@keyframes _tbp{0%{transform:translateX(-100%)}100%{transform:translateX(260%)}}</style><div style="font-size:18px;font-weight:800;letter-spacing:.08em;opacity:.92">谁炸塌的？！</div><div style="width:128px;height:3px;border-radius:999px;background:rgba(255,255,255,.14);overflow:hidden"><div style="width:42%;height:100%;border-radius:999px;background:#fbbf24;animation:_tbp 1.05s cubic-bezier(.4,0,.2,1) infinite"></div></div></div><script>(function(){var d=false;function hide(){if(d)return;d=true;var e=document.getElementById('toy-boot-splash');if(!e)return;e.style.opacity='0';e.style.pointerEvents='none';setTimeout(function(){e.remove()},260);}window.__TOY_BOOT_READY__=hide;window.addEventListener('load',function(){requestAnimationFrame(function(){requestAnimationFrame(hide)})});setTimeout(hide,4500);})();</script>
+  <div id="app">
+    <!-- 3D Micro-Voxel Cosmic Megastructure Stage -->
+    <div id="stage3d" aria-label="3D宇宙热梗巨构拆迁舞台"></div>
+
+    <!-- Serious Punch 0.12s B&W Anime Impact Flash Overlay -->
+    <div id="punchFlashOverlay" class="punch-flash-overlay" aria-hidden="true"></div>
+
+    <!-- Dynamic Weapon HUD Crosshair (tracks pointer/aim & syncs with 3D weapon orientation) -->
+    <div id="aimCrosshair" class="aim-crosshair mode-spoon" aria-hidden="true">
+      <div class="xh-ring"></div>
+      <span class="xh-tick xh-top"></span>
+      <span class="xh-tick xh-bottom"></span>
+      <span class="xh-tick xh-left"></span>
+      <span class="xh-tick xh-right"></span>
+      <span class="xh-dot"></span>
+      <span class="xh-hit xh-h1"></span>
+      <span class="xh-hit xh-h2"></span>
+      <span class="xh-hit xh-h3"></span>
+      <span class="xh-hit xh-h4"></span>
+    </div>
+
+    <!-- Animated 3D Micro-Voxel Megastructure Loader Curtain -->
+    <div id="modelLoader" class="model-loader" role="status" aria-live="polite">
+      <div class="loader-card">
+        <div class="loader-stage" aria-hidden="true">
+          <span class="loader-spark spark-1"></span>
+          <span class="loader-spark spark-2"></span>
+          <span class="loader-spark spark-3"></span>
+          <div class="loader-voxel-rig">
+            <span class="vox-cube vox-c1"></span>
+            <span class="vox-cube vox-c2"></span>
+            <span class="vox-cube vox-c3"></span>
+            <span class="vox-cube vox-c4"></span>
+            <span class="vox-cube vox-c5"></span>
+          </div>
+          <div class="loader-pedestal"></div>
+        </div>
+        <div class="loader-title">行星级巨构吊装中</div>
+        <div id="loaderStatus" class="loader-status">正在校准地球曲率与微体素场...</div>
+        <div class="loader-bar-wrap">
+          <div class="loader-bar-track">
+            <div id="loaderBarFill" class="loader-bar-fill"></div>
+          </div>
+          <div id="loaderRider" class="loader-rider" aria-hidden="true">
+            <span data-slot-icon="bomb"></span>
+          </div>
+        </div>
+        <div class="loader-meta">
+          <span id="loaderCount">初始化 16³ 区块</span>
+          <strong id="loaderPct">12%</strong>
+        </div>
+      </div>
+    </div>
+
+    <!-- Physical Shutter Transition Curtain -->
+    <div id="shutterOverlay" class="shutter-overlay" aria-hidden="true">
+      <div class="shutter-blade shutter-top"></div>
+      <div class="shutter-blade shutter-bottom"></div>
+      <div class="shutter-badge" id="shutterBadge">半个地球 · 捧腹奶娃</div>
+    </div>
+
+    <!-- Frameless Editorial Kinetic Callouts -->
+    <div id="floatLayer" class="float-layer" aria-hidden="true"></div>
+
+    <!-- Slim Swiss Editorial Top Bar -->
+    <header class="hud-top">
+      <button type="button" id="btnShardSwitch" class="pill pill-shard" aria-label="切换尺度与热梗巨构">
+        <span class="pill-ico" data-slot-icon="shard"></span>
+        <span id="hudShardLabel" class="pill-text">半个地球 · 奶娃</span>
+        <span class="pill-ico pill-ico-sm" data-slot-icon="chevronDown"></span>
+      </button>
+
+      <div class="pill pill-telemetry" id="hudTelemetry">
+        <span class="tele-v" id="hudSupportPct">100%</span>
+        <div class="tele-bar-wrap">
+          <div class="tele-track">
+            <div class="tele-fill" id="supportFill"></div>
+            <div class="tele-threshold" title="塌房临界线 34%"></div>
+          </div>
+          <span class="tele-sub" id="hudTimerLabel">完整 100% · 22.0s</span>
+        </div>
+      </div>
+
+      <div class="hud-top-right">
+        <button type="button" id="btnUpgrade" class="pill pill-coin" aria-label="梗币余额与升级强化">
+          <span class="pill-ico coin-ico" data-slot-icon="coin"></span>
+          <span id="hudCoinText">0</span>
+          <span id="upgradeAlertDot" class="alert-dot hidden"></span>
+        </button>
+
+        <button type="button" id="btnMore" class="icon-fab" aria-label="更多功能" aria-expanded="false">
+          <span data-slot-icon="more"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Progressive-Disclosure Swiss Popover Menu -->
+    <aside id="moreMenu" class="more-menu hidden" aria-label="更多面板">
+      <div class="more-director">
+        <div class="more-director-head">
+          <span class="more-ico accent" data-slot-icon="collapse"></span>
+          <div>
+            <div class="more-director-name" id="hudStageLabel">第 1 阶 · 宇宙拆迁工</div>
+            <div class="more-director-sub" id="hudDirectorSub">按住开火连发 · 砸塌领海量梗币</div>
+          </div>
+        </div>
+        <div class="more-score-row">
+          <span>累计碎块 <strong id="hudTotalVoxels">0</strong></span>
+          <span>塌房次数 <strong id="hudCollapseCount">0</strong></span>
+        </div>
+        <div class="more-liveops" id="hudLiveOps">8 把跨时代大招武器 · 持续解锁进化</div>
+      </div>
+
+      <div class="more-grid">
+        <button type="button" id="btnRank" class="more-item">
+          <span class="more-ico" data-slot-icon="trophy"></span>
+          <span>全站榜单</span>
+        </button>
+        <button type="button" id="btnDailyGift" class="more-item accent">
+          <span class="more-ico" data-slot-icon="gift"></span>
+          <span id="dailyGiftLabel">每日资助金</span>
+        </button>
+        <button type="button" id="btnOpenArsenalMenu" class="more-item">
+          <span class="more-ico" data-slot-icon="arsenal"></span>
+          <span>8把军火库</span>
+        </button>
+        <button type="button" id="btnResetRound" class="more-item">
+          <span class="more-ico" data-slot-icon="rebuild"></span>
+          <span>刷新本轮巨像</span>
+        </button>
+        <button type="button" id="btnMute" class="more-item more-item-wide">
+          <span class="more-ico" id="muteIconSlot"></span>
+          <span id="muteBtnLabel">音效与 BGM 已开</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Frameless Editorial Live Ticker -->
+    <div class="relay-feed" id="relayFeed" aria-live="polite"></div>
+
+    <!-- Idiot-Proof First-Touch Gesture Cue -->
+    <div class="gesture-cue" id="gestureCue">
+      <span class="cue-ico" data-slot-icon="drag"></span>
+      <span>拖动环绕 · 点击或按住连发 · 攒梗币解锁黑洞与动漫大招</span>
+    </div>
+
+    <!-- Braun / Dieter Rams Single-Thumb Bottom Dock -->
+    <footer class="hud-bottom">
+      <div class="weapon-dock-row">
+        <div class="weapon-tray" id="weaponTray" role="listbox" aria-label="快捷武器栏"></div>
+        <button type="button" id="btnArsenal" class="btn-arsenal" aria-label="打开8把武器军火库">
+          <span class="btn-ico" data-slot-icon="arsenal"></span>
+          <span class="arsenal-lbl">军火库</span>
+          <span id="arsenalBadgeDot" class="alert-dot hidden"></span>
+        </button>
+      </div>
+
+      <div class="action-bar">
+        <button type="button" id="btnCamLeft" class="btn-orbit" aria-label="向左旋转视角">
+          <span data-slot-icon="orbitLeft"></span>
+        </button>
+
+        <button type="button" id="btnFire" class="btn-fire">
+          <span class="btn-ico" data-slot-icon="fire"></span>
+          <span id="btnFireLabel">按住连发开拆</span>
+        </button>
+
+        <button type="button" id="btnCamRight" class="btn-orbit" aria-label="向右旋转视角">
+          <span data-slot-icon="orbitRight"></span>
+        </button>
+
+        <button type="button" id="btnSnapshot" class="btn-orbit btn-snap" aria-label="拍摄战损拍立得" title="拍战损晒图">
+          <span data-slot-icon="camera"></span>
+        </button>
+      </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden" role="status"></div>
+
+    <!-- Modal 1: Scale Tier + Per-Megastructure Switcher -->
+    <div id="shardModal" class="modal toy-safe-modal-backdrop hidden" role="dialog" aria-modal="true">
+      <div class="modal-card toy-safe-modal-shell">
+        <div class="modal-header">
+          <div>
+            <h2>切换宇宙尺度与热梗巨构</h2>
+            <p>尺度越大梗币倍率越高 · 随时切换 4 尊招牌巨像</p>
+          </div>
+          <button type="button" class="btn-close" data-close="shardModal" aria-label="关闭"></button>
+        </div>
+        <div class="modal-body toy-safe-modal-scroll">
+          <div class="section-mini-title">1. 选择奇观尺度（决定背景与赏金倍率）</div>
+          <div id="scaleTierRow" class="scale-tier-grid"></div>
+          <div class="section-mini-title" style="margin-top:14px;">2. 选择要拆迁的热梗巨构</div>
+          <div id="shardGrid" class="arena-list"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 2: 8-Weapon Multi-Era Arsenal Drawer -->
+    <div id="arsenalModal" class="modal toy-safe-modal-backdrop hidden" role="dialog" aria-modal="true">
+      <div class="modal-card toy-safe-modal-shell">
+        <div class="modal-header">
+          <div>
+            <h2>宇宙拆迁军火库（8 把专属大招）</h2>
+            <p id="arsenalBalanceSub">当前梗币：0 · 最多同时装备 3 把到快捷栏</p>
+          </div>
+          <button type="button" class="btn-close" data-close="arsenalModal" aria-label="关闭"></button>
+        </div>
+        <div class="modal-body toy-safe-modal-scroll">
+          <div id="arsenalEraTabs" class="tab-row"></div>
+          <div id="arsenalList" class="arsenal-list"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 3: 4-Track Incremental Upgrade Shop -->
+    <div id="upgradeModal" class="modal toy-safe-modal-backdrop hidden" role="dialog" aria-modal="true">
+      <div class="modal-card modal-quota toy-safe-modal-shell">
+        <div class="modal-header">
+          <div>
+            <h2>拆迁工程升级树</h2>
+            <p id="upgradeBalanceSub">当前梗币：0 · 强化口径、连发、倍率与单轮时长</p>
+          </div>
+          <button type="button" class="btn-close" data-close="upgradeModal" aria-label="关闭"></button>
+        </div>
+        <div class="modal-body toy-safe-modal-scroll">
+          <div id="upgradeList" class="upgrade-list"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 4: Round Time-Up Settlement -->
+    <div id="roundEndModal" class="modal toy-safe-modal-backdrop hidden" role="dialog" aria-modal="true">
+      <div class="modal-card modal-quota toy-safe-modal-shell">
+        <div class="modal-header">
+          <div>
+            <h2 id="roundEndTitle">本轮施工时间到！</h2>
+            <p id="roundEndSub">辛苦了包工头，带着赚到的梗币去升级再战吧</p>
+          </div>
+          <button type="button" class="btn-close" data-close="roundEndModal" aria-label="关闭"></button>
+        </div>
+        <div class="modal-body toy-safe-modal-scroll">
+          <div class="fw-stats" id="roundEndStats"></div>
+          <div class="round-end-actions">
+            <button type="button" id="btnRoundUpgrade" class="btn-primary">
+              <span class="btn-ico" data-slot-icon="upgrade"></span>
+              <span>去升级强化</span>
+            </button>
+            <button type="button" id="btnRoundArsenal" class="btn-secondary">
+              <span class="btn-ico" data-slot-icon="arsenal"></span>
+              <span>换新大招武器</span>
+            </button>
+            <button type="button" id="btnRoundRestart" class="btn-secondary round-end-wide">
+              <span class="btn-ico" data-slot-icon="rebuild"></span>
+              <span>立即开启下一轮施工</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 5: 5 Native Leaderboards -->
+    <div id="rankModal" class="modal toy-safe-modal-backdrop hidden" role="dialog" aria-modal="true">
+      <div class="modal-card toy-safe-modal-shell">
+        <div class="modal-header">
+          <div>
+            <h2>全站拆迁荣誉榜</h2>
+            <p>最高阶梯 · 单炮碎块 · 累计粉碎 · 塌房次数 · 梗币大亨</p>
+          </div>
+          <button type="button" class="btn-close" data-close="rankModal" aria-label="关闭"></button>
+        </div>
+        <div class="modal-body toy-safe-modal-scroll">
+          <div id="rankTabs" class="tab-row"></div>
+          <div id="rankList" class="rank-list"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 6: Unified 3D Polaroid Camera + Physically Ejecting Photo Studio (100% Aligned with EP07) -->
+    <div id="collapseModal" class="modal toy-safe-modal-backdrop hidden" role="dialog" aria-modal="true">
+      <div class="modal-card modal-collapse toy-safe-modal-shell">
+        <button type="button" id="btnCloseCollapse" class="btn-close fw-close" data-close="collapseModal" aria-label="关闭"></button>
+        <div class="modal-body modal-collapse-body toy-safe-modal-scroll">
+          <div class="fw-head">
+            <div class="fw-badge" id="collapseBadge">
+              <span class="fw-badge-ico" data-slot-icon="collapse"></span>
+              <span id="collapseBadgeText">宇宙级塌房时刻</span>
+            </div>
+            <h2 id="collapseTitle">巨像轰然倒塌！</h2>
+          </div>
+
+          <div class="polaroid-camera-stage" id="polaroidCameraStage" aria-label="3D拍立得相机与相纸，拖拽旋转，点相机重拍，点照片放大">
+            <div class="polaroid-flash-veil" id="polaroidFlashVeil" aria-hidden="true"></div>
+            <span class="polaroid-camera-hint" id="polaroidCameraHint">拖拽旋转 · 点相机重拍 · 点照片放大</span>
+          </div>
+
+          <div class="fw-stats" id="collapseStatsRow"></div>
+
+          <div class="fw-actions" id="collapseActionsBar">
+            <button type="button" id="btnSavePoster" class="btn-primary">
+              <span class="btn-ico" data-slot-icon="camera"></span>
+              <span id="btnSavePosterLabel">存拍立得</span>
+            </button>
+            <button type="button" id="btnCopyShare" class="btn-secondary">
+              <span class="btn-ico" data-slot-icon="copy"></span>
+              <span id="btnCopyShareLabel">复制文案</span>
+            </button>
+            <button type="button" id="btnNextColossus" class="btn-secondary hidden">
+              <span class="btn-ico" data-slot-icon="rebuild"></span>
+              <span id="btnNextColossusLabel">下一阶巨像</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./app.UFRIJQYY.js"></script>
+</body>
+</html>
